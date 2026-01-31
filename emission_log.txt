@@ -1,0 +1,3 @@
+Concrete,20,Truck,150,450.0
+Concrete,60,Train,200,960.0
+Steel,70,Truck,40,420.0
